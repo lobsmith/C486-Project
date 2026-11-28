@@ -259,11 +259,15 @@ module traffic_controller(
     
     // determine whether Blue Street has vehicle detection from either direction
     wire blue_vehicle_detected;
-    assign blue_vehicle_detected = blue_sensor_north || blue_sensor_south;
+    assign blue_vehicle_detected = ~(blue_sensor_north & blue_sensor_south);
     
     // determine whether Purple Street has vehicle detection from either direction
     wire purple_vehicle_detected;
-    assign purple_vehicle_detected = purple_sensor_east || purple_sensor_west;
+    assign purple_vehicle_detected = ~(purple_sensor_east & purple_sensor_west);
+
+    // Hall sensors are active-low, so results must be inverted
+    // DeMorgan's Law: (~A | ~B) = ~(A & B)
+    // Verilog does not have a built-in NAND operator
     
     /************************* SENSOR RELEVANCE *************************/
     
