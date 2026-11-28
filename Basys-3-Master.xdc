@@ -3,13 +3,6 @@ set_property -dict { PACKAGE_PIN W5   IOSTANDARD LVCMOS33 } [get_ports clk]
 create_clock -add -name sys_clk_pin -period 10.00 -waveform {0 5} [get_ports clk]
 
 
-## Switches: temporarily simulate the four Hall sensors (sw 0-3)
-set_property -dict { PACKAGE_PIN V17 IOSTANDARD LVCMOS33 } [get_ports {blue_sensor_north}]
-set_property -dict { PACKAGE_PIN V16 IOSTANDARD LVCMOS33 } [get_ports {blue_sensor_south}]
-set_property -dict { PACKAGE_PIN W16 IOSTANDARD LVCMOS33 } [get_ports {purple_sensor_east}]
-set_property -dict { PACKAGE_PIN W17 IOSTANDARD LVCMOS33 } [get_ports {purple_sensor_west}]
-
-
 ## LEDs: traffic lights and waiting indicators (LED 0-7)
 set_property -dict { PACKAGE_PIN U16 IOSTANDARD LVCMOS33 } [get_ports {blue_green}]
 set_property -dict { PACKAGE_PIN E19 IOSTANDARD LVCMOS33 } [get_ports {blue_yellow}]
@@ -46,12 +39,16 @@ set_property -dict { PACKAGE_PIN U18 IOSTANDARD LVCMOS33 } [get_ports {reset}]
 ##Pmod Header JA: not used
 
 ##Pmod Header JB: top row for Blue Street Hall sensors, bottom row for Blue Street LED outputs
+set_property -dict { PACKAGE_PIN A14   IOSTANDARD LVCMOS33 } [get_ports {blue_sensor_north}];         #Sch name = JB1
+set_property -dict { PACKAGE_PIN A16   IOSTANDARD LVCMOS33 } [get_ports {blue_sensor_south}];         #Sch name = JB2
 set_property -dict { PACKAGE_PIN A15   IOSTANDARD LVCMOS33 } [get_ports {blue_red_external}];         #Sch name = JB7
 set_property -dict { PACKAGE_PIN A17   IOSTANDARD LVCMOS33 } [get_ports {blue_yellow_external}];      #Sch name = JB8
 set_property -dict { PACKAGE_PIN C15   IOSTANDARD LVCMOS33 } [get_ports {blue_green_external}];       #Sch name = JB9
 set_property -dict { PACKAGE_PIN C16   IOSTANDARD LVCMOS33 } [get_ports {blue_waiting_external}];     #Sch name = JB10
 
 ##Pmod Header JC: top row for Purple Street Hall sensors, bottom row for Purple Street LED outputs
+set_property -dict { PACKAGE_PIN K17   IOSTANDARD LVCMOS33 } [get_ports {purple_sensor_east}];        #Sch name = JC1
+set_property -dict { PACKAGE_PIN M18   IOSTANDARD LVCMOS33 } [get_ports {purple_sensor_west}];        #Sch name = JC2
 set_property -dict { PACKAGE_PIN L17   IOSTANDARD LVCMOS33 } [get_ports {purple_red_external}];       #Sch name = JC7
 set_property -dict { PACKAGE_PIN M19   IOSTANDARD LVCMOS33 } [get_ports {purple_yellow_external}];    #Sch name = JC8
 set_property -dict { PACKAGE_PIN P17   IOSTANDARD LVCMOS33 } [get_ports {purple_green_external}];     #Sch name = JC9
