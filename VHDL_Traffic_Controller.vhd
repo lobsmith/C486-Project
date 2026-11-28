@@ -293,11 +293,12 @@ begin
     
     -------------------------- SENSOR DETECTION --------------------------
     
-    -- determine whether Blue Street has vehicle detection from either direction
-    blue_vehicle_detected <= blue_sensor_north or blue_sensor_south;
-    
-    -- determine whether Purple Street has vehicle detection from either direction
-    purple_vehicle_detected <= purple_sensor_east or purple_sensor_west;
+    -- determine whether each street has vehicle detection from either direction
+    -- Hall sensors are active-low, so results must be inverted
+    -- DeMorgan's Law: (not A) or (not B) = not (A and B)
+    -- VHDL has a built-in NAND operator that is not used here (consistent with Verilog limitation)
+    blue_vehicle_detected <= not (blue_sensor_north and blue_sensor_south);
+    purple_vehicle_detected <= not (purple_sensor_east and purple_sensor_west);
     
     -------------------------- SENSOR RELEVANCE --------------------------
     
