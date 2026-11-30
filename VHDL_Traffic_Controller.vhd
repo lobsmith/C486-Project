@@ -34,13 +34,13 @@ entity traffic_controller is
         blue_waiting            : out STD_LOGIC;       -- blue waiting indicator
         purple_waiting          : out STD_LOGIC;       -- purple waiting indicator
 
-        -- OUTPUTS: 4 external Blue breadboard LEDs (bottom row of JB connector)
+        -- OUTPUTS: 4 external Blue breadboard LEDs (bottom row of JXADC connector)
         blue_red_external       : out STD_LOGIC;       -- JB(7)  - A15
         blue_yellow_external    : out STD_LOGIC;       -- JB(8)  - A17
         blue_green_external     : out STD_LOGIC;       -- JB(9)  - C15
         blue_waiting_external   : out STD_LOGIC;       -- JB(10) - C16
         
-        -- OUTPUTS: 4 external Purple breadboard LEDs (bottom row of JC connector)
+        -- OUTPUTS: 4 external Purple breadboard LEDs (bottom row of JA connector)
         purple_red_external     : out STD_LOGIC;       -- JC(7)  - L17
         purple_yellow_external  : out STD_LOGIC;       -- JC(8)  - M19
         purple_green_external   : out STD_LOGIC;       -- JC(9)  - P17
@@ -102,15 +102,15 @@ architecture Behavioral of traffic_controller is
     signal blue_vehicle_detected    : STD_LOGIC;
     signal purple_vehicle_detected  : STD_LOGIC;
 
-    ------------- EXTERNAL LED DISPLAY (JB/JC CONNECTORS) -------------
+    ----------- EXTERNAL LED DISPLAY (JA/JXADC CONNECTORS) ------------
 
-    -- BLUE STREET (JB connector)
+    -- BLUE STREET (JXADC connector)
     blue_red_external     <= blue_red;
     blue_yellow_external  <= blue_yellow;
     blue_green_external   <= blue_green;
     blue_waiting_external <= blue_waiting;
     
-    -- PURPLE STREET (JC connector)
+    -- PURPLE STREET (JA connector)
     purple_red_external     <= purple_red;
     purple_yellow_external  <= purple_yellow;
     purple_green_external   <= purple_green;
