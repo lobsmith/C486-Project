@@ -36,25 +36,25 @@ set_property -dict { PACKAGE_PIN W4   IOSTANDARD LVCMOS33 } [get_ports {an[3]}]
 set_property -dict { PACKAGE_PIN U18 IOSTANDARD LVCMOS33 } [get_ports {reset}]
 
 
-##Pmod Header JA: not used
+##Pmod Header JA: Purple Street LEDs (bottom row) and Blue North sensor (top row)
+set_property -dict { PACKAGE_PIN J1 IOSTANDARD LVCMOS33 } [get_ports {blue_sensor_north}];         # Sch name = JA1
+set_property -dict { PACKAGE_PIN H1 IOSTANDARD LVCMOS33 } [get_ports {purple_red_external}];       # Sch name = JA7
+set_property -dict { PACKAGE_PIN K2 IOSTANDARD LVCMOS33 } [get_ports {purple_yellow_external}];    # Sch name = JA8
+set_property -dict { PACKAGE_PIN H2 IOSTANDARD LVCMOS33 } [get_ports {purple_green_external}];     # Sch name = JA9
+set_property -dict { PACKAGE_PIN G3 IOSTANDARD LVCMOS33 } [get_ports {purple_waiting_external}];   # Sch name = JA10
 
-##Pmod Header JB: top row for Blue Street Hall sensors, bottom row for Blue Street LED outputs
-set_property -dict { PACKAGE_PIN A14   IOSTANDARD LVCMOS33 } [get_ports {blue_sensor_north}];         #Sch name = JB1
-set_property -dict { PACKAGE_PIN A16   IOSTANDARD LVCMOS33 } [get_ports {blue_sensor_south}];         #Sch name = JB2
-set_property -dict { PACKAGE_PIN A15   IOSTANDARD LVCMOS33 } [get_ports {blue_red_external}];         #Sch name = JB7
-set_property -dict { PACKAGE_PIN A17   IOSTANDARD LVCMOS33 } [get_ports {blue_yellow_external}];      #Sch name = JB8
-set_property -dict { PACKAGE_PIN C15   IOSTANDARD LVCMOS33 } [get_ports {blue_green_external}];       #Sch name = JB9
-set_property -dict { PACKAGE_PIN C16   IOSTANDARD LVCMOS33 } [get_ports {blue_waiting_external}];     #Sch name = JB10
+##Pmod Header JB: Blue South sensor (top row)
+set_property -dict { PACKAGE_PIN A14 IOSTANDARD LVCMOS33 } [get_ports {blue_sensor_south}];        # Sch name = JB1
 
-##Pmod Header JC: top row for Purple Street Hall sensors, bottom row for Purple Street LED outputs
-set_property -dict { PACKAGE_PIN K17   IOSTANDARD LVCMOS33 } [get_ports {purple_sensor_east}];        #Sch name = JC1
-set_property -dict { PACKAGE_PIN M18   IOSTANDARD LVCMOS33 } [get_ports {purple_sensor_west}];        #Sch name = JC2
-set_property -dict { PACKAGE_PIN L17   IOSTANDARD LVCMOS33 } [get_ports {purple_red_external}];       #Sch name = JC7
-set_property -dict { PACKAGE_PIN M19   IOSTANDARD LVCMOS33 } [get_ports {purple_yellow_external}];    #Sch name = JC8
-set_property -dict { PACKAGE_PIN P17   IOSTANDARD LVCMOS33 } [get_ports {purple_green_external}];     #Sch name = JC9
-set_property -dict { PACKAGE_PIN R18   IOSTANDARD LVCMOS33 } [get_ports {purple_waiting_external}];   #Sch name = JC10
+##Pmod Header JC: Purple East sensor (top row)
+set_property -dict { PACKAGE_PIN K17 IOSTANDARD LVCMOS33 } [get_ports {purple_sensor_east}];       # Sch name = JC1
 
-##Pmod Header JXADC: not used
+##Pmod Header JXADC: Blue Street LEDs (bottom row) and Purple West sensor (top row)
+set_property -dict { PACKAGE_PIN J3 IOSTANDARD LVCMOS33 } [get_ports {purple_sensor_west}];        # Sch name = XA1_P or JXADC1
+set_property -dict { PACKAGE_PIN K3 IOSTANDARD LVCMOS33 } [get_ports {blue_red_external}];         # Sch name = XA1_N or JXADC7
+set_property -dict { PACKAGE_PIN M3 IOSTANDARD LVCMOS33 } [get_ports {blue_yellow_external}];      # Sch name = XA2_N or JXADC8
+set_property -dict { PACKAGE_PIN M1 IOSTANDARD LVCMOS33 } [get_ports {blue_green_external}];       # Sch name = XA3_N or JXADC9
+set_property -dict { PACKAGE_PIN N1 IOSTANDARD LVCMOS33 } [get_ports {blue_waiting_external}];     # Sch name = XA4_N or JXADC10
 
 
 ##VGA Connector: not used
