@@ -34,13 +34,13 @@ entity traffic_controller is
         blue_waiting            : out STD_LOGIC;       -- blue waiting indicator
         purple_waiting          : out STD_LOGIC;       -- purple waiting indicator
 
-        -- OUTPUTS: 4 external Blue breadboard LEDs (JXADC connector)
+        -- OUTPUTS: 4 external Blue breadboard LEDs (bottom row of JXADC connector)
         blue_red_external       : out STD_LOGIC;       -- JXADC(7)  - K3
         blue_yellow_external    : out STD_LOGIC;       -- JXADC(8)  - M3
         blue_green_external     : out STD_LOGIC;       -- JXADC(9)  - M1
         blue_waiting_external   : out STD_LOGIC;       -- JXADC(10) - N1
         
-        -- OUTPUTS: 4 external Purple breadboard LEDs (JA connector)
+        -- OUTPUTS: 4 external Purple breadboard LEDs (bottom row of JA connector)
         purple_red_external     : out STD_LOGIC;       -- JA(7)  - H1
         purple_yellow_external  : out STD_LOGIC;       -- JA(8)  - K2
         purple_green_external   : out STD_LOGIC;       -- JA(9)  - H2
