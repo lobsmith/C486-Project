@@ -34,17 +34,17 @@ entity traffic_controller is
         blue_waiting            : out STD_LOGIC;       -- blue waiting indicator
         purple_waiting          : out STD_LOGIC;       -- purple waiting indicator
 
-        -- OUTPUTS: 4 external Blue breadboard LEDs (bottom row of JXADC connector)
-        blue_red_external       : out STD_LOGIC;       -- JB(7)  - A15
-        blue_yellow_external    : out STD_LOGIC;       -- JB(8)  - A17
-        blue_green_external     : out STD_LOGIC;       -- JB(9)  - C15
-        blue_waiting_external   : out STD_LOGIC;       -- JB(10) - C16
+        -- OUTPUTS: 4 external Blue breadboard LEDs (JXADC connector)
+        blue_red_external       : out STD_LOGIC;       -- JXADC(7)  - K3
+        blue_yellow_external    : out STD_LOGIC;       -- JXADC(8)  - M3
+        blue_green_external     : out STD_LOGIC;       -- JXADC(9)  - M1
+        blue_waiting_external   : out STD_LOGIC;       -- JXADC(10) - N1
         
-        -- OUTPUTS: 4 external Purple breadboard LEDs (bottom row of JA connector)
-        purple_red_external     : out STD_LOGIC;       -- JC(7)  - L17
-        purple_yellow_external  : out STD_LOGIC;       -- JC(8)  - M19
-        purple_green_external   : out STD_LOGIC;       -- JC(9)  - P17
-        purple_waiting_external : out STD_LOGIC;       -- JC(10) - R18
+        -- OUTPUTS: 4 external Purple breadboard LEDs (JA connector)
+        purple_red_external     : out STD_LOGIC;       -- JA(7)  - H1
+        purple_yellow_external  : out STD_LOGIC;       -- JA(8)  - K2
+        purple_green_external   : out STD_LOGIC;       -- JA(9)  - H2
+        purple_waiting_external : out STD_LOGIC;       -- JA(10) - G3
         
         -- OUTPUTS: four-digit seven-segment timer display
         seg                     : out STD_LOGIC_VECTOR(6 downto 0);
