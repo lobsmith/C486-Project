@@ -21,6 +21,16 @@ Hardware platform:
 - `purple_sensor_east`: Hall-effect sensor on Purple Street
 - `purple_sensor_west`: Hall-effect sensor on Purple Street
 ### Outputs
+#### External LED Outputs
+- `blue_red_external`: Blue Street red light
+- `blue_yellow_external`: Blue Street yellow light
+- `blue_green_external`: Blue Street green light
+- `purple_red_external`: Purple Street red light
+- `purple_yellow_external`: Purple Street yellow light
+- `purple_green_external`: Purple Street green light
+- `blue_waiting_external`: Blue Street waiting indicator
+- `purple_waiting_external`: Purple Street waiting indicator
+#### Onboard FPGA Outputs
 - `blue_red`: Blue Street red light
 - `blue_yellow`: Blue Street yellow light
 - `blue_green`: Blue Street green light
@@ -133,7 +143,6 @@ The controller should be checked for the following behaviors:
 The Verilog and VHDL implementations should be tested under equivalent conditions to support a fair comparison.
 
 ## 9. Additional Notes
-
 * The project is designed for the Digilent Basys 3 board. Pin assignments must match the included XDC file, and physical sensor inputs must be connected according to the circuit's wiring configuration.
 * The elapsed seconds display is a planned enhancement and should only be considered part of the implementation if the corresponding display logic and FPGA pin assignments are included in the submitted version.
 * For successful execution, use the included Vivado project when available and ensure that the correct implementation is selected before generating the bitstream.
