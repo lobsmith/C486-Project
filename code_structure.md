@@ -10,6 +10,8 @@
 * Purple Street: Red, Yellow, Green
 * Blue waiting indicator
 * Purple waiting indicator
+* Onboard FPGA LEDs for above outputs
+* Onboard FPGA timer
 ## 2. FSM State Definitions & Architecture
 * ALL_RED_TO_BLUE
 * BLUE_GREEN
